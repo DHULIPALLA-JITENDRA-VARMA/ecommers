@@ -1,0 +1,14 @@
+vercel Link:-
+https://ecommers-d5y0tfumw-jitendra-varmas-projects.vercel.app
+
+
+steps to run:-
+1) Install Dependencies:- npm install
+
+2)Run in DEvelopment MOdel:- npm run dev
+    This will start the development server,
+    typically on http://localhost:5173
+
+3)Build for Production(optional):- npm run build
+
+4)Preview Production Build(optional):- npm run preview
